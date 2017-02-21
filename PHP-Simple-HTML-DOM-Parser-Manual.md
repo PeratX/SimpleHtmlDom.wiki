@@ -211,7 +211,7 @@ Logger::info($e->innerText); // Returns: " foo <b>bar</b>"
 Logger::info($e->plaintext); // Returns: " foo bar"
 ```
 
-|Attribute|Name|Usage|
+|Attribute Name|Usage|
 | ------------- |:-----|
 |$e->tag|Read or write the tag name of element.|
 |$e->outerText|Read or write the outer HTML text of element.|
