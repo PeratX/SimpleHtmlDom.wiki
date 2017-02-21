@@ -178,3 +178,61 @@ $es = $html->find('text');
 // Find all comment (<!--...-->) blocks 
 $es = $html->find('comment');
 ```
+
+How to access the HTML element's attributes?
+============
+Get, Set and Remove attributes
+--------------------
+```php
+// Get a attribute ( If the attribute is non-value attribute (eg. checked, selected...), it will returns true or false)
+$value = $e->href;
+
+// Set a attribute(If the attribute is non-value attribute (eg. checked, selected...), set it's value as true or false)
+$e->href = 'my link';
+
+// Remove a attribute, set it's value as null! 
+$e->href = null;
+
+// Determine whether a attribute exist? 
+if(isset($e->href)) 
+        Logger::info('href exist!');
+```
+
+Magic attributes
+--------------------
+```php
+// Example
+$html = SimpleHtmlDom::initDomFromString("<div>foo <b>bar</b></div>"); 
+$e = $html->find("div", 0);
+
+Logger::info($e->tag); // Returns: " div"
+Logger::info($e->outerText); // Returns: " <div>foo <b>bar</b></div>"
+Logger::info($e->innerText); // Returns: " foo <b>bar</b>"
+Logger::info($e->plaintext); // Returns: " foo bar"
+```
+
+|Attribute|Name|Usage|
+| ------------- |:-----|
+|$e->tag|Read or write the tag name of element.|
+|$e->outerText|Read or write the outer HTML text of element.|
+|$e->innerText|Read or write the inner HTML text of element.|
+|$e->plaintext|Read or write the plain text of element.|
+
+Tips
+--------------------
+```php
+// Extract contents from HTML 
+Logger::info($html->plaintext);
+
+// Wrap a element
+$e->outerText = '<div class="wrap">' . $e->outerText . '<div>';
+
+// Remove a element, set it's outerText as an empty string 
+$e->outerText = '';
+
+// Append a element
+$e->outerText = $e->outerText . '<div>foo<div>';
+
+// Insert a element
+$e->outerText = '<div>foo<div>' . $e->outerText;
+```
