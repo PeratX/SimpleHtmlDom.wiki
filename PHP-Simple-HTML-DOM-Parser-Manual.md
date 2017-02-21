@@ -160,7 +160,7 @@ Attribute Filters
 Supports these operators in attribute selectors:
 
 |Filter|Description|
-| ------------- | -----:|
+| ------------- |:-----|
 |[attribute]|Matches elements that have the specified attribute.|
 |[!attribute]|Matches elements that don't have the specified attribute.|
 |[attribute=value]|Matches elements that have the specified attribute with a certain value.|
