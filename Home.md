@@ -1,1 +1,1 @@
-Welcome to the SimpleHtmlDom wiki!
+__[Manual](https://github.com/PeratX/SimpleHtmlDom/wiki/PHP-Simple-HTML-DOM-Parser-Manual)__
