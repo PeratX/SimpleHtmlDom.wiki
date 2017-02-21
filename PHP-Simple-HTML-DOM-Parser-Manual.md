@@ -51,3 +51,34 @@ foreach($html->find('div.article') as $article) {
 
 print_r($articles);
 ```
+
+How to create HTML DOM object?
+============
+Quick way
+--------------------
+```php
+// Create a DOM object from a string
+$html = SimpleHtmlDom::initDomFromString('<html><body>Hello!</body></html>');
+
+// Create a DOM object from a URL
+$html = SimpleHtmlDom::initDomFromFile('http://www.google.com/');
+
+// Create a DOM object from a HTML file
+$html = SimpleHtmlDom::initDomFromFile('test.htm');
+```
+
+Object-oriented way
+--------------------
+```php
+// Create a DOM object
+$html = new SimpleHtmlDom();
+
+// Load HTML from a string
+$html->load('<html><body>Hello!</body></html>');
+
+// Load HTML from a URL 
+$html->loadFile('http://www.google.com/');
+
+// Load HTML from a HTML file 
+$html->loadFile('test.htm');
+```
