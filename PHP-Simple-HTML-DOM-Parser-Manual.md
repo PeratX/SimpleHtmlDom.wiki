@@ -298,8 +298,6 @@ How to customize the parsing behavior?
 ============
 Callback function
 --------------------
-__TODO: restore this feature__
-
 ```php
 // Write a function with parameter "$element"
 public function myCallback(SimpleHtmlDomNode $element) {
