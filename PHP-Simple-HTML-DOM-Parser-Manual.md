@@ -1,6 +1,6 @@
 Contents
 ============
-* [Quick Start](#Quick-Start)
+* [Quick Start](#quick-start)
 
 Quick Start
 ============
