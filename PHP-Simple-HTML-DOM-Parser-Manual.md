@@ -7,7 +7,7 @@ Contents
 * [How to traverse the DOM tree?](#how-to-traverse-the-dom-tree)
 * [How to dump contents of DOM object?](#how-to-dump-contents-of-dom-object)
 * [How to customize the parsing behavior?](#how-to-customize-the-parsing-behavior)
-* [API-Reference](https://github.com/PeratX/SimpleHtmlDom/wiki/API-Reference)
+* [API Reference](https://github.com/PeratX/SimpleHtmlDom/wiki/API-Reference)
 
 Quick Start
 ============
@@ -263,8 +263,6 @@ Logger::info($html->getElementById("div1")->childNodes(1)->childNodes(1)->childN
 
 Traverse the DOM tree
 --------------------
-You can also call methods with Camel naming convertions.
-
 |Type|Method|Description|
 | ------- | ------ |:-----|
 |mixed|$e->children([int $index])|Returns the Nth child object if index is set, otherwise return an array of children.|
