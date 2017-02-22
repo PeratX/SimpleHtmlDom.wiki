@@ -52,7 +52,7 @@ Other methods
 |bool|$e->hasAttribute($name)|isset($e->attribute)|
 |void|$e->removeAttribute($name)|$e->attribute = null|
 |element|$e->getElementById($id)|$e->find("#$id", 0)|
-|mixed|$e->getElementsById($id[,$index])|$e->find("#$id"[, int $index])|
+|mixed|$e->getElementsById($id[, $index])|$e->find("#$id"[, int $index])|
 |element|$e->getElementByTagName($name)|$e->find($name, 0)|
 |mixed|$e->getElementsByTagName($name[, $index])|$e->find($name[, int $index])|
 |element|$e->parentNode()|$e->parent()|
