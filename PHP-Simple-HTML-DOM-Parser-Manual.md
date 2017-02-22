@@ -236,3 +236,28 @@ $e->outerText = $e->outerText . '<div>foo<div>';
 // Insert a element
 $e->outerText = '<div>foo<div>' . $e->outerText;
 ```
+
+How to traverse the DOM tree?
+============
+Background Knowledge
+--------------------
+```php
+// If you are not so familiar with HTML DOM, check this link to learn more... 
+
+// Example
+echo $html->find("#div1", 0)->children(1)->children(1)->children(2)->id;
+// or 
+echo $html->getElementById("div1")->childNodes(1)->childNodes(1)->childNodes(2)->getAttribute('id');
+```
+
+Traverse the DOM tree
+--------------------
+You can also call methods with Camel naming convertions.
+|Type|Method|Description|
+| --- | --- |:-----|
+|mixed|$e->children([int $index])|Returns the Nth child object if index is set, otherwise return an array of children.|
+|element|$e->parent()|Returns the parent of element.|
+|element|$e->firstChild()|Returns the first child of element, or null if not found.|
+|element|$e->lastChild()|Returns the last child of element, or null if not found.|
+|element|$e->nextSibling()|Returns the next sibling of element, or null if not found.|
+|element|$e->prevSibling()|Returns the previous sibling of element, or null if not found.|
