@@ -262,3 +262,46 @@ You can also call methods with Camel naming convertions.
 |element|$e->lastChild()|Returns the last child of element, or null if not found.|
 |element|$e->nextSibling()|Returns the next sibling of element, or null if not found.|
 |element|$e->prevSibling()|Returns the previous sibling of element, or null if not found.|
+
+How to dump contents of DOM object?
+============
+Quick way
+--------------------
+```php
+// Dumps the internal DOM tree back into string 
+$str = $html;
+
+// Print it!
+echo $html; 
+```
+
+Object-oriented way
+--------------------
+```php
+// Dumps the internal DOM tree back into string 
+$str = $html->save();
+
+// Dumps the internal DOM tree back into a file 
+$html->save('result.htm');
+```
+
+How to customize the parsing behavior?
+============
+Callback function
+--------------------
+__TODO: restore this feature__
+
+```php
+// Write a function with parameter "$element"
+function my_callback($element) {
+        // Hide all <b> tags 
+        if ($element->tag=='b')
+                $element->outertext = '';
+} 
+
+// Register the callback function with it's function name
+$html->set_callback('my_callback');
+
+// Callback function will be invoked while dumping
+echo $html;
+```
