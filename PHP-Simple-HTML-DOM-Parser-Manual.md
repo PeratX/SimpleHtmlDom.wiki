@@ -7,6 +7,7 @@ Contents
 * [How to traverse the DOM tree?](#how-to-traverse-the-dom-tree)
 * [How to dump contents of DOM object?](#how-to-dump-contents-of-dom-object)
 * [How to customize the parsing behavior?](#how-to-customize-the-parsing-behavior)
+* [API-Reference](https://github.com/PeratX/SimpleHtmlDom/wiki/API-Reference)
 
 Quick Start
 ============
