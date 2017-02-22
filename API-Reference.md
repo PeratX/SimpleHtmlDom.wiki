@@ -7,3 +7,16 @@ Helper functions
 | ---- | :-- | :--- |
 |object|str_get_html(string $content)|Creates a DOM object from a string.|
 |object|file_get_html(string $filename)|Creates a DOM object from a file or a URL.|
+
+DOM methods & properties
+------------------
+|Type|Name|Description|
+| ---- | :-- | :--- |
+|void|__construct(string $filename)|Constructor, set the filename parameter will automatically load the contents, either text or file/url.|
+string plaintext|Returns the contents extracted from HTML.|
+|void|clear()|Clean up memory.|
+|void|load(string $content)|Load contents from a string.|
+|string|save([string $filename])|Dumps the internal DOM tree back into a string. If the $filename is set, result string will save to file.|
+|void|loadFile(string $filename)|Load contents from a from a file or a URL.|
+|void|setCallback(callable $callable)|Set a callback function.|
+|mixed|find(string $selector[, int $index])|Find elements by the CSS selector. Returns the Nth element object if index is set, otherwise return an array of object.|
