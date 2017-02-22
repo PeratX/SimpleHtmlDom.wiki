@@ -1,6 +1,12 @@
 Contents
 ============
 * [Quick Start](#quick-start)
+* [How to create HTML DOM object?](#how-to-create-html-dom-object)
+* [How to find HTML elements?](#how-to-find-html-elements)
+* [How to access the HTML element's attributes?](#how-to-access-the-html-elements-attributes)
+* [How to traverse the DOM tree?](#how-to-traverse-the-dom-tree)
+* [How to dump contents of DOM object?](#how-to-dump-contents-of-dom-object)
+* [How to customize the parsing behavior?](#how-to-customize-the-parsing-behavior)
 
 Quick Start
 ============
