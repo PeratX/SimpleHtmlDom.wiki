@@ -253,8 +253,9 @@ echo $html->getElementById("div1")->childNodes(1)->childNodes(1)->childNodes(2)-
 Traverse the DOM tree
 --------------------
 You can also call methods with Camel naming convertions.
+
 |Type|Method|Description|
-| --- | --- |:-----|
+| ------- | ------ |:-----|
 |mixed|$e->children([int $index])|Returns the Nth child object if index is set, otherwise return an array of children.|
 |element|$e->parent()|Returns the parent of element.|
 |element|$e->firstChild()|Returns the first child of element, or null if not found.|
