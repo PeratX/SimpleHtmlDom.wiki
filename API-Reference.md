@@ -17,7 +17,7 @@ DOM methods & properties
 |void|load(string $content)|Load contents from a string.|
 |string|save([string $filename])|Dumps the internal DOM tree back into a string. If the $filename is set, result string will save to file.|
 |void|loadFile(string $filename)|Load contents from a from a file or a URL.|
-|void|setCallback(callable $callable)|Set a callback function.|
+|void|setCallback(callable $callback)|Set a callback function.|
 |mixed|find(string $selector[, int $index])|Find elements by the CSS selector. Returns the Nth element object if index is set, otherwise return an array of object.|
 
 Element methods & properties 
