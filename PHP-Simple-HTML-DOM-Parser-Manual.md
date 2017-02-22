@@ -245,9 +245,9 @@ Background Knowledge
 // If you are not so familiar with HTML DOM, check this link to learn more... 
 
 // Example
-echo $html->find("#div1", 0)->children(1)->children(1)->children(2)->id;
+Logger::info($html->find("#div1", 0)->children(1)->children(1)->children(2)->id);
 // or 
-echo $html->getElementById("div1")->childNodes(1)->childNodes(1)->childNodes(2)->getAttribute('id');
+Logger::info($html->getElementById("div1")->childNodes(1)->childNodes(1)->childNodes(2)->getAttribute('id'));
 ```
 
 Traverse the DOM tree
@@ -272,7 +272,7 @@ Quick way
 $str = $html;
 
 // Print it!
-echo $html; 
+Logger::info($html); 
 ```
 
 Object-oriented way
@@ -293,15 +293,15 @@ __TODO: restore this feature__
 
 ```php
 // Write a function with parameter "$element"
-function my_callback($element) {
+public function myCallback(SimpleHtmlDomNode $element) {
         // Hide all <b> tags 
         if ($element->tag=='b')
-                $element->outertext = '';
+                $element->outerText = '';
 } 
 
 // Register the callback function with it's function name
-$html->set_callback('my_callback');
+$html->setCallback([$this, "myCallback"]);
 
 // Callback function will be invoked while dumping
-echo $html;
+Logger::info($html);
 ```
